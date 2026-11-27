@@ -1,0 +1,6 @@
+{
+  "name": "MAISON SÉVRE",
+  "description": "An extraordinary expression of specialty coffee, culinary craftsmanship, and contemporary architectural hospitality.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
