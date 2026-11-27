@@ -69,10 +69,10 @@ export function HeroSection({
       >
         <MediaImage
           src={MEDIA.heroInterior}
-          alt="Sunlit monolithic Roman travertine coffee bar inside Maison Sévre"
+          alt="Sunlit monolithic Roman travertine coffee bar inside Kovz Concept"
           priority
           className="w-full h-full"
-          fallbackTitle="Maison Sévre Sanctuary"
+          fallbackTitle="Kovz Concept Sanctuary"
         />
       </div>
 

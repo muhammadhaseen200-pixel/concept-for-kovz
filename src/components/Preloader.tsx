@@ -49,7 +49,7 @@ export function Preloader({ onComplete }: PreloaderProps) {
           Specialty Coffee &amp; Salon
         </span>
         <div className="font-serif text-4xl sm:text-5xl md:text-6xl tracking-[0.14em] font-normal text-[#F4F0E8]">
-          MAISON SÉVRE
+          KOVZ CONCEPT
         </div>
         <div className="w-48 h-[1px] bg-[#F4F0E8]/15 relative overflow-hidden mt-2">
           <div

@@ -14,7 +14,7 @@ export function Footer({ contact, onNavigate, onOpenReservation }: FooterProps) 
           {/* Brand */}
           <div className="md:col-span-5 space-y-5">
             <div className="font-serif text-3xl tracking-[0.18em] text-[#F4F0E8]">
-              MAISON SÉVRE
+              KOVZ CONCEPT
             </div>
             <p className="text-sm text-[#D9D0C3]/75 max-w-sm leading-relaxed">
               An architectural sanctuary dedicated to single-estate coffee, ceremonial
@@ -84,7 +84,7 @@ export function Footer({ contact, onNavigate, onOpenReservation }: FooterProps) 
         {/* Bottom Copyright & Decorative Wordmark */}
         <div className="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-[#D9D0C3]/55">
           <span>
-            &copy; {new Date().getFullYear()} Maison Sévre. Sample luxury hospitality
+            &copy; {new Date().getFullYear()} Kovz Concept. Sample luxury hospitality
             showcase.
           </span>
           <span className="uppercase tracking-[0.2em]">
@@ -96,7 +96,7 @@ export function Footer({ contact, onNavigate, onOpenReservation }: FooterProps) 
           aria-hidden="true"
           className="mt-12 pt-4 border-t border-[#F4F0E8]/5 text-center font-serif text-[clamp(2.8rem,10vw,8.5rem)] leading-none tracking-[0.14em] text-[#F4F0E8]/[0.06] select-none overflow-hidden"
         >
-          MAISON SÉVRE
+          KOVZ CONCEPT
         </div>
       </div>
     </footer>

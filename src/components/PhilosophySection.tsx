@@ -102,7 +102,7 @@ export function PhilosophySection() {
                 degrees, and hospitality delivered with unhurried grace.
               </p>
               <p>
-                At Maison Sévre, we treat every cup as an architectural study in balance.
+                At Kovz Concept, we treat every cup as an architectural study in balance.
                 From regenerative micro-lots roasted in small five-kilogram batches to
                 viennoiserie laminated over seventy-two hours with cultured Normandy butter,
                 nothing is rushed and nothing is ornamental.

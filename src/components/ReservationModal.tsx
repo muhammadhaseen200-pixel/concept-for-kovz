@@ -38,7 +38,7 @@ export function ReservationModal({
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
-    const refCode = `MS-${Math.floor(1000 + Math.random() * 9000)}`;
+    const refCode = `KC-${Math.floor(1000 + Math.random() * 9000)}`;
     setConfirmedRef(refCode);
   };
 

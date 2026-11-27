@@ -421,8 +421,8 @@ export const DEFAULT_CONTACT_CONFIG: CafeContactConfig = {
   addressLine1: '18 Rue des Archives (Sample Address)',
   addressLine2: 'Quartier du Marais · Replace with your city',
   phone: '+00 (0)1 42 00 00 00',
-  email: 'concierge@maisonsevre.example',
-  instagram: '@maisonsevre.example',
+  email: 'concierge@kovzconcept.example',
+  instagram: '@kovzconcept.example',
   hoursWeekdays: 'Mon – Fri · 07:30 – 19:30',
   hoursWeekend: 'Sat – Sun · 08:30 – 20:30',
 };

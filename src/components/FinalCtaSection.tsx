@@ -16,7 +16,7 @@ export function FinalCtaSection({
       <div className="absolute inset-0">
         <MediaImage
           src={MEDIA.finalTwilight}
-          alt="Twilight ambiance inside Maison Sévre with warm brass lamp and stoneware espresso cup"
+          alt="Twilight ambiance inside Kovz Concept with warm brass lamp and stoneware espresso cup"
           className="w-full h-full"
           fallbackTitle="Evening Sanctuary"
         />

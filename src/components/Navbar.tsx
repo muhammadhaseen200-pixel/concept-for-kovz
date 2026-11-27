@@ -81,7 +81,7 @@ export function Navbar({
             }}
             className="font-serif text-xl sm:text-2xl tracking-[0.18em] text-[#F4F0E8] whitespace-nowrap shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C5A77D]"
           >
-            MAISON SÉVRE
+            KOVZ CONCEPT
           </a>
 
           {/* Zone 2: Clean Single-Line Nav Links */}

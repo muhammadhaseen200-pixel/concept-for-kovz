@@ -343,7 +343,7 @@ export function LocationContactSection({
                 </div>
                 <div className="mt-2 bg-[#11100F]/95 border border-[#C5A77D]/40 px-4 py-1.5 text-center">
                   <span className="block font-serif text-base text-[#F4F0E8]">
-                    MAISON SÉVRE
+                    KOVZ CONCEPT
                   </span>
                   <span className="block text-[10px] uppercase tracking-[0.18em] text-[#C5A77D]">
                     {contact.addressLine1}

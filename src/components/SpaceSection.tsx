@@ -85,7 +85,7 @@ export function SpaceSection() {
             <div className="aspect-[16/9] w-full overflow-hidden">
               <MediaImage
                 src={MEDIA.spaceSalon}
-                alt="Architectural lounge seating in curved oak and travertine inside Maison Sévre"
+                alt="Architectural lounge seating in curved oak and travertine inside Kovz Concept"
                 className="w-full h-full"
                 fallbackTitle="The Salon Interior"
               />
